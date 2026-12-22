@@ -7,7 +7,7 @@ from .service import JB2ClientManager
 
 import httpx
 import platform
-import config
+import app.config as config
 
 
 @asynccontextmanager

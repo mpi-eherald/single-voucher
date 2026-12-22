@@ -1,4 +1,4 @@
-from config import baseUrl
+from app.config import baseUrl
 
 import time
 import httpx
